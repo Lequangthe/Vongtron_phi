@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">VÒNG TRÒN PHI</string>
+    <string name="welcome_message">Chào mừng bạn đến với VÒNG TRÒN PHI\nSẵn sàng để đo chưa?</string>
+    <string name="settings">Cài đặt</string>
+    <string name="reset">Đặt lại</string>
+    <string name="open_camera">Mở Máy ảnh</string>
+    <string name="camera_measurement">Đo qua Máy ảnh</string>
+    <string name="back">Quay lại</string>
+    <string name="circumference">Chu vi</string>
+    <string name="radius">Bán kính</string>
+    <string name="diameter">Đường kính</string>
+    <string name="area">Diện tích</string>
+    <string name="dimensions">Kích thước</string>
+    <string name="preferred_unit">Đơn vị ưu tiên</string>
+    <string name="calibration">Hiệu chuẩn</string>
+    <string name="calibration_desc">Điều chỉnh hình tròn trên màn hình chính để khớp với một vật thể đã biết kích thước, sau đó nhập kích thước của nó bên dưới.</string>
+    <string name="known_diameter">Đường kính đã biết (mm)</string>
+    <string name="calibrate">Hiệu chuẩn</string>
+    <string name="current_scale">Tỷ lệ hiện tại: %.2f px/mm</string>
+    <string name="camera_permission_required">Cần có quyền truy cập máy ảnh để đo các vật thể vật lý.</string>
+    <string name="grant_permission">Cấp quyền</string>
+    <string name="home">Trang chủ</string>
+    <string name="camera">Máy ảnh</string>
+</resources>
